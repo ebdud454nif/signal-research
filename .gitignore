@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 编辑器 / 工具配置
+.claude/
+.vscode/
+.idea/
+
+# 数据缓存（可由 data/loader.py 重新生成）
+data/cache/
+
+# 个人学习笔记 / 面试准备（不发布）
+LEARNING.md
+INTERVIEW_GUIDE.md
